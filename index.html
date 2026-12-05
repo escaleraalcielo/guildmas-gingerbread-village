@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24110f">
+  <meta name="description" content="Step into a tiny gingerbread village, light its windows, stir up snow, and play a candy-matching game.">
+  <title>Crumb Hollow — A gingerbread village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#village">Skip to the village</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top" aria-label="Crumb Hollow home">Crumb Hollow</a>
+    <nav aria-label="Main navigation">
+      <a href="#village">Village</a>
+      <a href="#gallery">Bakery</a>
+      <a href="#game">Play</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title"><span class="line"><span data-line style="--i:0">A village made</span></span><span class="line"><span data-line style="--i:1">of gingerbread</span></span></h1>
+        <p class="lead">Six little houses. One snowy night. Come in from the cold and make yourself at home.</p>
+        <a class="button" href="#village">Enter the village</a>
+      </div>
+      <div class="hero-stamp" aria-label="Open all night">
+        <span>Fresh from</span>
+        <strong>the oven</strong>
+        <span>Open all night</span>
+      </div>
+    </section>
+
+    <section id="village" class="village-section" aria-labelledby="village-title">
+      <div class="wrap village-heading">
+        <div>
+          <h2 id="village-title">Welcome to Crumb Hollow</h2>
+          <p>The bakery is still warm. Follow the peppermint path and peek in every window.</p>
+        </div>
+        <div class="village-facts" aria-label="Village facts">
+          <p><strong>6</strong><span>cookie houses</span></p>
+          <p><strong>12</strong><span>hidden sweets</span></p>
+          <p><strong>∞</strong><span>snowfall</span></p>
+        </div>
+      </div>
+
+      <div class="village-stage wrap">
+        <canvas id="village-canvas" width="1200" height="700" aria-label="An illustrated gingerbread village with six frosted cookie houses, candy trees, and falling snow. Use the house buttons below to explore each building.">
+          Crumb Hollow has six gingerbread houses: a cottage, bakery, workshop, observatory, inn, and train station.
+        </canvas>
+        <div class="scene-toolbar" aria-label="Village weather and lighting">
+          <button type="button" data-scene-control="night" aria-pressed="true">Night</button>
+          <button type="button" data-scene-control="snow" aria-pressed="true">Snow</button>
+          <button type="button" data-scene-control="candy" aria-pressed="false">Candy lights</button>
+        </div>
+      </div>
+
+      <div class="house-index wrap" aria-label="Explore the houses">
+        <p class="house-index-intro">Choose a doorstep</p>
+        <div class="house-buttons">
+          <button type="button" data-house="cottage"><span>Cocoa Cottage</span><small>The baker’s home</small></button>
+          <button type="button" data-house="bakery"><span>Sugar &amp; Spice</span><small>Still warm inside</small></button>
+          <button type="button" data-house="workshop"><span>Toy Workshop</span><small>Made by tiny hands</small></button>
+          <button type="button" data-house="observatory"><span>Star Gazer</span><small>Watch the winter sky</small></button>
+          <button type="button" data-house="inn"><span>The Frosted Inn</span><small>A room by the fire</small></button>
+          <button type="button" data-house="train-station"><span>Peppermint Halt</span><small>The last train home</small></button>
+        </div>
+        <p class="house-description" data-house-description aria-live="polite">The whole village is glowing. Pick a house to see who is still awake.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section wrap" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <h2 id="gallery-title">From the bakery</h2>
+        <p>Our village takes its cues from real gingerbread: crisp edges, sticky sugar, and rather too many sweets.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="photo photo-large">
+          <img src="assets/gingerbread-house.jpg" alt="A handmade gingerbread house decorated with icing" width="1000" height="750">
+          <figcaption><strong>Icing, piped by hand</strong><span>No two rooftops are the same</span></figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/decorated-christmas-cookies.jpg" alt="Freshly baked gingerbread cookies" width="1000" height="750">
+          <figcaption><strong>The first batch</strong><span>Baked dark and spicy</span></figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/classic-candy-cane.jpg" alt="Colorful candy canes and holiday sweets" width="1000" height="750">
+          <figcaption><strong>A little extra candy</strong><span>Everything is edible</span></figcaption>
+        </figure>
+        <figure class="photo photo-wide">
+          <img src="assets/winter-bakery.jpg" alt="A gingerbread village display with many decorated houses" width="1000" height="750">
+          <figcaption><strong>A whole sweet street</strong><span>Six houses, built one wall at a time</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="game" class="game-section" aria-labelledby="game-title">
+      <div class="wrap game-layout">
+        <div class="game-copy">
+          <h2 id="game-title">Find the sweet pairs</h2>
+          <p>Twelve little treats are hiding under icing. Turn over two at a time and match every pair to light up the village.</p>
+          <p class="game-note">A small game for a slow winter evening. There is no timer, and the candy will wait for you.</p>
+          <a class="text-link" href="#village">Back to the village</a>
+        </div>
+        <div id="candy-game" class="game-card" data-game-root data-ui>
+          <div class="game-card-heading">
+            <h3>The candy cupboard</h3>
+            <button type="button" data-game-restart>Start again</button>
+          </div>
+          <div class="game-stats" aria-label="Game progress">
+            <p><span>Moves</span><strong data-game-moves>0</strong></p>
+            <p><span>Pairs found</span><strong data-game-matched>0 / 6</strong></p>
+          </div>
+          <p class="game-status" data-game-status aria-live="polite">Choose a card to begin.</p>
+          <div class="game-board" data-game-board></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="making-section wrap" aria-labelledby="making-title">
+      <h2 id="making-title">Baked with agents</h2>
+      <div class="making-grid">
+        <p>This little village was planned in parallel. One agent built the illustrated scene, another made the candy game, and another gathered the bakery photographs.</p>
+        <p>The pieces were brought together in one dependency-free website. The scene, weather controls, and game all talk to each other, so every match adds a little more light.</p>
+      </div>
+      <a class="button button-dark" href="https://github.com/escaleraalcielo/guildmas-gingerbread-village">View the recipe</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-card">
+      <svg class="footer-scallops" viewBox="0 0 1200 30" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 30V12Q25-8 50 12T100 12T150 12T200 12T250 12T300 12T350 12T400 12T450 12T500 12T550 12T600 12T650 12T700 12T750 12T800 12T850 12T900 12T950 12T1000 12T1050 12T1100 12T1150 12T1200 12V30Z"/></svg>
+      <div class="footer-signoff">
+        <h2>Stay for another cookie</h2>
+        <p>Crumb Hollow is a tiny imaginary place, built for the Guildmas gingerbread challenge.</p>
+      </div>
+      <div class="footer-address">
+        <a href="#village">The village</a>
+        <a href="#gallery">The bakery</a>
+        <a href="#game">The candy cupboard</a>
+        <a href="https://github.com/escaleraalcielo/guildmas-gingerbread-village">Source &amp; credits</a>
+      </div>
+    </div>
+    <p class="footer-imprint wrap">Made of cookies, code, and a little Christmas magic.</p>
+  </footer>
+
+  <script defer src="scene.js"></script>
+  <script defer src="game.js"></script>
+  <script defer src="village.js"></script>
+</body>
+</html>

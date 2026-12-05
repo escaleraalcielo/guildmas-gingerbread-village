@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "guildmas-gingerbread-village"
+version = "1.0.0"
+description = "An interactive gingerbread village built with parallel Factory agents."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+guildmas-village = "guildmas_village:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["guildmas_village.py"]
