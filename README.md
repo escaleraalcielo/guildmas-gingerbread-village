@@ -41,3 +41,16 @@ The page shell, layout, accessibility, integration, and review were handled by t
 - `assets/` — photographs and credits
 
 The photographs are licensed as described in `assets/CREDITS.md`. Everything else in the village is drawn in code.
+
+## GitHub Actions is disabled
+
+As of 2026-12-22, these workflows are disabled to stay within the free Actions tier, with no paid usage:
+
+- `.github/workflows/pages.yml`
+
+No checks, scheduled jobs, deployments or releases run from them. Run tests and builds locally, and don't wait for CI.
+The workflow files are unchanged. To turn them back on:
+
+```sh
+gh workflow enable pages.yml -R escaleraalcielo/guildmas-gingerbread-village
+```
